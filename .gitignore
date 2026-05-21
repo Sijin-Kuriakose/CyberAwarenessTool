@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 keystrokes.log
 .DS_Store
+.vscode/
+phishing_simulation/phished_credentials.txt
